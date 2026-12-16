@@ -12,11 +12,11 @@ from shrpp_core import (
 
 def run_t31():
     core = SHRPPCore(dimension=5)
-    N = 80
+    N = 70
     fib_times = core.fibonacci_time(N)
     periodic_times = np.arange(N, dtype=np.float64) * TAU0
     omegas_per = np.append(np.linspace(0.01, 10.0, 2000), 2.0 * np.pi / TAU0)
-    omegas_fib = np.linspace(0.5, 2.2, 1000)
+    omegas_fib = np.linspace(4.1, 4.65, 300)
     A_per = resonance_spectrum(periodic_times, omegas_per)
     A_fib = resonance_spectrum(fib_times, omegas_fib)
     max_per = float(np.max(A_per))
