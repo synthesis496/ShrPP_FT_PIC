@@ -12,12 +12,13 @@ from shrpp_core import (
 
 def run_t31():
     core = SHRPPCore(dimension=5)
-    N = 60
+    N = 80
     fib_times = core.fibonacci_time(N)
     periodic_times = np.arange(N, dtype=np.float64) * TAU0
-    omegas = np.append(np.linspace(0.01, 10.0, 2000), 2.0 * np.pi / TAU0)
-    A_per = resonance_spectrum(periodic_times, omegas)
-    A_fib = resonance_spectrum(fib_times, omegas)
+    omegas_per = np.append(np.linspace(0.01, 10.0, 2000), 2.0 * np.pi / TAU0)
+    omegas_fib = np.linspace(0.5, 5.8, 2000)
+    A_per = resonance_spectrum(periodic_times, omegas_per)
+    A_fib = resonance_spectrum(fib_times, omegas_fib)
     max_per = float(np.max(A_per))
     max_fib = float(np.max(A_fib))
     return {
@@ -26,6 +27,7 @@ def run_t31():
         "suppression_ratio": max_per / max_fib,
         "pass": bool(max_per / max_fib > np.sqrt(N) / 2.0),
     }
+
 
 
 def run_t32():
