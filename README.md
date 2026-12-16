@@ -9,7 +9,7 @@
 Developed by **Chutiphong Bunloed**  
 Independent Researcher, Buriram, Thailand  
 ORCID: [0009-0003-4295-7521](https://orcid.org/0009-0003-4295-7521)  
-DOI: [10.5281/Zenodo.23384785](https://doi.org/10.5281/Zenodo.23384785)
+DOI: [10.5281/Zenodo.23207762](https://doi.org/10.5281/Zenodo.23207762)
 
 ---
 
@@ -232,8 +232,6 @@ Alternating phases use \((-1)^n\theta_0\). Defaults are defined in `shrpp_core.p
 
 This repository is distributed under the [GNU Affero General Public License v3.0](LICENSE).
 
-Copyright (c) 2026 Chutiphong Bunloed. All Rights Reserved.
-
 ## Citation
 
 ```bibtex
@@ -250,7 +248,3 @@ Copyright (c) 2026 Chutiphong Bunloed. All Rights Reserved.
 
 Machine-readable citation metadata is available in [`CITATION.cff`](CITATION.cff).
 
-## Contact
-
-- Email: [synthesis496@gmail.com](mailto:synthesis496@gmail.com)
-- Repository: <https://github.com/synthesis496/ShrPP_FT_PIC>
