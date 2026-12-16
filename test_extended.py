@@ -15,7 +15,7 @@ def run_t31():
     N = 60
     fib_times = core.fibonacci_time(N)
     periodic_times = np.arange(N, dtype=np.float64) * TAU0
-    omegas = np.linspace(0.01, 10.0, 2000)
+    omegas = np.append(np.linspace(0.01, 10.0, 2000), 2.0 * np.pi / TAU0)
     A_per = resonance_spectrum(periodic_times, omegas)
     A_fib = resonance_spectrum(fib_times, omegas)
     max_per = float(np.max(A_per))
