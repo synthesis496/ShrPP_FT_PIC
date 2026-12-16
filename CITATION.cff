@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or theoretical framework, please cite it as below."
+title: "ShrPP_FT_PIC: Symmetry-Healed Recursive Photonic Processor (SHRPP-F)"
+version: v5.0.0
+doi: 10.5281/zenodo.25296487
+date-released: 2026-12-16
+url: "https://github.com/synthesis496/ShrPP_FT_PIC"
+repository-code: "https://github.com/synthesis496/ShrPP_FT_PIC"
+license: AGPL-3.0
+authors:
+  - family-names: "Bunloed"
+    given-names: "Chutiphong"
+keywords:
+  - open-quantum-systems
+  - fibonacci-time
+  - lindblad-dynamics
+  - photonic-integrated-circuits
+  - measurement-free-readout
+  - quantum-simulation
