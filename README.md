@@ -276,3 +276,19 @@ Claims in the [`shrpp_blueprint.pdf`](shrpp_blueprint.pdf) should be interpreted
 ## License
 
 Licensed under the GNU Affero General Public License v3.0. See [`LICENSE`](LICENSE).
+
+## Citation
+
+If you use `ShrPP_FT_PIC` or reference the SHRPP-F framework in your research, please cite:
+
+```bibtex
+@software{synthesis496_shrpp_ft_pic,
+  author       = {synthesis496},
+  title        = {{ShrPP\_FT\_PIC: Symmetry-Healed Recursive Photonic Processor (SHRPP-F)}},
+  year         = {2026},
+  publisher    = {Zenodo},
+  version      = {v5.0.0},
+  doi          = {10.5281/zenodo.23207762},
+  url          = {https://github.com/synthesis496/ShrPP_FT_PIC}
+}
+```
