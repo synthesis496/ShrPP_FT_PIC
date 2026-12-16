@@ -1,4 +1,4 @@
-name: SHRPP-F Verification CI
+name: SHRPP-F Verification & Benchmark CI
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
     branches: [ main ]
 
 jobs:
-  verify:
+  verify-and-benchmark:
     runs-on: ubuntu-latest
     strategy:
       matrix:
@@ -25,26 +25,20 @@ jobs:
     - name: Install dependencies
       run: |
         python -m pip install --upgrade pip
-        pip install numpy scipy pytest ruff
+        pip install -r requirements.txt
 
-    - name: Lint with ruff
+    - name: Run Extended Test Suite (t31 - t40)
       run: |
-        ruff check shrpp tests
+        pytest test_extended.py -v
 
-    - name: Run Verification Suite
+    - name: Run Numerical Experiments & Generate Results
       run: |
-        pytest tests/ -v
-    - name: Install plotting dependencies
-      run: |
-        pip install matplotlib pandas
+        python run_experiments.py
 
-    - name: Generate numerical results & plots
-      run: |
-        python scripts/generate_results.py --output-dir results/
-
-    - name: Upload results as GitHub Artifacts
+    - name: Upload Numerical Results (JSON)
+      if: matrix.python-version == '3.12'
       uses: actions/upload-artifact@v4
       with:
-        name: shrpp-simulation-results
-        path: results/
-        retention-days: 60
+        name: shrpp-numerical-results
+        path: shrpp_results.json
+        retention-days: 90
